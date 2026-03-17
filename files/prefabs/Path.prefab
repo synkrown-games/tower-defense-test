@@ -1,0 +1,96 @@
+{
+  "name": "Path",
+  "icon": null,
+  "_id": null,
+  "useThreeJS": false,
+  "position": {
+    "x": 50,
+    "y": 100
+  },
+  "depth": 0,
+  "angle": 0,
+  "scale": {
+    "x": 1,
+    "y": 1
+  },
+  "enabled": true,
+  "persistent": false,
+  "parentRelative": true,
+  "parentOffset": {
+    "x": 0,
+    "y": 0
+  },
+  "parentAngleOffset": 0,
+  "tags": [],
+  "modules": [
+    {
+      "type": "TDPath",
+      "enabled": true,
+      "exposedProperties": null,
+      "preventOffScreenRendering": false,
+      "preventOffScreenLoop": false,
+      "offscreenCullMargin": 100,
+      "pathMode": "gizmo",
+      "useSpline": true,
+      "splineResolution": 16,
+      "splineTension": 0.85,
+      "generationMode": "waypoints",
+      "generatedSegments": 4,
+      "pathWidth": 50,
+      "noiseAmount": 15,
+      "noiseFrequency": 0.5,
+      "smoothIterations": 2,
+      "startX": 0,
+      "startY": 0,
+      "endX": 400,
+      "endY": 300,
+      "generateCurvy": true,
+      "curviness": 50,
+      "gizmoPoints": [
+        {
+          "x": 100,
+          "y": 0
+        },
+        {
+          "x": 100,
+          "y": 200
+        },
+        {
+          "x": 350,
+          "y": 200
+        },
+        {
+          "x": 350,
+          "y": 50
+        },
+        {
+          "x": 600,
+          "y": 50
+        },
+        {
+          "x": 600,
+          "y": 300
+        },
+        {
+          "x": 700,
+          "y": 300
+        }
+      ],
+      "showPath": true,
+      "pathColor": "#6f542f",
+      "pathBorderColor": "#228844",
+      "showPoints": false,
+      "pointColor": "#ffff00",
+      "pointRadius": 8,
+      "showDirection": false,
+      "showGizmoAlways": true,
+      "pathStyle": "solid",
+      "showPathBorder": true,
+      "pathOpacity": 0.8
+    }
+  ],
+  "children": [],
+  "deactivateOutsideViewport": false,
+  "viewportMargin": 256,
+  "alwaysActive": false
+}
